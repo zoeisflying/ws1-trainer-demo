@@ -17,6 +17,9 @@ export default function HomePage() {
         <Button asChild>
           <Link href="/api/health">Kiểm tra API Health</Link>
         </Button>
+        <Button asChild variant="outline">
+          <Link href="/events">Danh sách sự kiện</Link>
+        </Button>
       </div>
     </main>
   );
